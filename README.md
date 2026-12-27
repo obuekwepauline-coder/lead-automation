@@ -1,18 +1,20 @@
-# Lead conversation and call booking automation
+# Follow up leads and prepare for sales calls
 
-**Platform:** n8n
+## The business problem
 
-Handles prospect replies, call bookings and cancellations for an agency.
+Interested prospects can wait too long for a reply, and the team may join calls unprepared.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+Designed to answer prospects promptly, flag those who want to talk and give the team a short brief before each booked call.
 
-1. A reply form loads the conversation history from Airtable, generates a response and checks whether the prospect wants a live call.
-2. Call requests update Airtable and alert Slack; other replies keep the conversation going.
-3. A Calendly booking webhook finds the lead, writes a pre-call brief, updates or creates the record and posts the brief to Slack.
-4. A cancellation webhook sends a Slack alert.
+## What happens
 
-**Tools:** n8n Forms, Airtable, Google Generative Language API, Calendly, Slack, custom code
+1. A prospect replies and receives a response.
+2. The team is alerted if a call is wanted.
+3. When a call is booked, a briefing is shared and the customer record updated.
+4. The team is told if a call is cancelled.
 
-**Note:** The screenshot shows part of the canvas.
+![How it is built](screenshot.png)
+
+**Built with:** n8n
